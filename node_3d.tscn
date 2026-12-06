@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bhyxcewtmqhiq"]
+
+[sub_resource type="Environment" id="Environment_d7260"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_wheh1"]
+
+[sub_resource type="Compositor" id="Compositor_q72bt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d7260"]
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(0.32437298, 0.3017783, 0.33190775, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_d7260"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d7260"]
+
+[node name="World" type="Node" unique_id=427958064]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1601384120]
+environment = SubResource("Environment_d7260")
+camera_attributes = SubResource("CameraAttributesPractical_wheh1")
+compositor = SubResource("Compositor_q72bt")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="WorldEnvironment" unique_id=135063055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6372194, 0)
+
+[node name="Objects" type="Node3D" parent="." unique_id=585585388]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Objects" unique_id=831302460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.052923918, -0.36283433, 0.023010254)
+material_override = SubResource("StandardMaterial3D_d7260")
+use_collision = true
+size = Vector3(100, 0.02, 100)
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1671332761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.8312073, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1008231848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.100748, 0)
+mesh = SubResource("CapsuleMesh_d7260")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1746729658]
+shape = SubResource("CapsuleShape3D_d7260")
+
+[node name="HeadTarget" type="Node3D" parent="." unique_id=1883398804]
+
+[node name="CameraTarget" type="Node3D" parent="HeadTarget" unique_id=552288007]
+
+[node name="ActualHead" type="Node3D" parent="." unique_id=1816702674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4210794, 0)
+
+[node name="ActualCamera" type="Camera3D" parent="ActualHead" unique_id=1341558563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.06664443)

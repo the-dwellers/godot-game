@@ -10,14 +10,18 @@ config_version=5
 
 [application]
 
-config/name="Test Game"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/name="game"
+config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="game"
 
 [physics]
 
