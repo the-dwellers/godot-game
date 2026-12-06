@@ -1,26 +1,3 @@
 {
-    "terminal.integrated.shellIntegration.enabled": false,
-    "terminal.integrated.windowsUseConptyDll": false,
-    "terminal.integrated.defaultProfile.windows": "Git Bash",
-    
-    "godotTools.editorPath.godot4": "c:\\Users\\joekw\\Documents\\GODOT\\Godot_v4.7.2-stable_win64.exe",
-    "terminal.integrated.profiles.windows": {
-        
-        "PowerShell": {
-            "source": "PowerShell",
-            "icon": "terminal-powershell"
-        },
-        "Command Prompt": {
-            "path": [
-                "${env:windir}\\Sysnative\\cmd.exe",
-                "${env:windir}\\System32\\cmd.exe"
-            ],
-            "args": [],
-            "icon": "terminal-cmd"
-        },
-        "Git Bash": {
-            "path": "C:\\Program Files\\Git\\bin\\bash.exe",
-            
-        }
-    },
+    "godotTools.editorPath.godot4": "c:\\Users\\joekw\\Documents\\GODOT\\Godot_v4.7.2-stable_mono_win64.exe"
 }
